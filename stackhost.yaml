@@ -8,7 +8,7 @@ runtime:
 commands:
   package: "" # apt packages, space-separated (must be approved)
   build:
-    - "pip install -r requirements.txt
+    - "pip install -r requirements.txt"
   start: "python3 app.py"
 
 repository:
