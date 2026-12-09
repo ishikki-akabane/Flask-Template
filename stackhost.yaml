@@ -1,0 +1,16 @@
+user:
+  name: ishikki
+  github: xyz
+
+runtime:
+  image: "python:3.11-slim"
+
+commands:
+  package: "" # apt packages, space-separated (must be approved)
+  build:
+    - "pip install -r requirements.txt
+  start: "python3 app.py"
+
+repository:
+  branch: "main"
+  auto_deploy: True
